@@ -2,8 +2,8 @@
 
 The website for Lygia Way's show, The Errors Tour. It is a plain website with no build step.
 
-- `public/` is the whole website. Change the words in `public/index.html`. Photos are in `public/assets/img`, videos in `public/assets/video`, colors and layout in `public/assets/style.css`.
-- Version 2, a rework for cruise ship agents, is saved on the branch `version-2`.
+- `public/` is the whole website. Change the words in `public/index.html`. Photos are in `public/assets/img`, videos in `public/assets/video`, colors and layout in `public/assets/style-2.css`. The photos agents can download are in `public/assets/photos`.
+- This is version 2, a draft made for cruise ship agents (January 2027). The finished website is version 1, on the branch `main`.
 
 ## Put it on errorstour.com for free
 
@@ -20,12 +20,8 @@ After that, every change saved to your copy goes live on its own.
 
 Cloudflare Pages allows business websites on its free plan. Vercel's free plan is for personal sites only.
 
-## The photos
-
-Lygia's photos are real. Please never let an AI tool redraw her. In the wide juggling picture, only the curtain on the sides was made with AI.
-
 ## The booking form
 
 The form sends to LygiaWay@gmail.com through FormSubmit. The first time someone sends the form from a new web address, FormSubmit emails an "Activate Form" link. Click it once and the form works from then on.
 
-To use another email address, change `LygiaWay@gmail.com` in `public/index.html` and `public/assets/site.js`.
+To use another email address, change `LygiaWay@gmail.com` in `public/index.html` and `public/assets/site-2.js`.
